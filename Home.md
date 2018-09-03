@@ -4,4 +4,4 @@ Ground Swiper は、タブレット端末とWindows PCを接続して、Seaurchi
 
 Ground Swiperは、GSTPという独自のプロトコルを用いて端末間通信を行います。
 
-詳しくは [GSTP](/GSTP) の記事を。
+詳しくは [GSTP](GSTP) の記事を。
